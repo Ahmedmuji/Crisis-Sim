@@ -1,0 +1,19 @@
+{
+  "run_id": "map_small_reflexion_42",
+  "map": "map_small",
+  "strategy": "reflexion",
+  "provider": "local",
+  "seed": 42,
+  "ticks": 20,
+  "rescued": 0,
+  "deaths": 0,
+  "avg_rescue_time": 0.0,
+  "fires_extinguished": 0,
+  "roads_cleared": 0,
+  "energy_used": 0,
+  "tool_calls": 0,
+  "invalid_json": 0,
+  "replans": 0,
+  "hospital_overflow_events": 0,
+  "crisis_score": 0.0
+}

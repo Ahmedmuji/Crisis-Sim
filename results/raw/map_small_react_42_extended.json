@@ -1,0 +1,17 @@
+{
+  "run_id": "map_small_react_42",
+  "map": "map_small",
+  "strategy": "react",
+  "seed": 42,
+  "ticks": 5,
+  "rescued": 2,
+  "deaths": 0,
+  "avg_rescue_time": 4.0,
+  "fires_extinguished": 0,
+  "roads_cleared": 1,
+  "energy_used": 0,
+  "tool_calls": 0,
+  "invalid_json": 0,
+  "replans": 0,
+  "hospital_overflow_events": 0
+}

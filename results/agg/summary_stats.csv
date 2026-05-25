@@ -1,0 +1,6 @@
+,,rescued,rescued,rescued,rescued,deaths,deaths,deaths,deaths,crisis_score,crisis_score,crisis_score,crisis_score,fires_extinguished,fires_extinguished,roads_cleared,roads_cleared,hospital_overflow_events,hospital_overflow_events,invalid_json,invalid_json,avg_rescue_time,avg_rescue_time
+,,mean,std,min,max,mean,std,min,max,mean,std,min,max,mean,std,mean,std,mean,std,mean,std,mean,std
+strategy,map,,,,,,,,,,,,,,,,,,,,,,
+plan_execute,map_small,0.0,,0,0,0.0,,0,0,0.0,,0.0,0.0,0.0,,0.0,,0.0,,0.0,,0.0,
+react,map_small,0.0,,0,0,0.0,,0,0,0.0,,0.0,0.0,0.0,,0.0,,0.0,,0.0,,0.0,
+reflexion,map_small,0.0,,0,0,0.0,,0,0,0.0,,0.0,0.0,0.0,,0.0,,0.0,,0.0,,0.0,
